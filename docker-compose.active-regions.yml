@@ -108,7 +108,7 @@ services:
       - pg-apne1-data:/var/lib/postgresql
 
   otel-collector:
-    image: otel/opentelemetry-collector-contrib:0.153.0
+    image: otel/opentelemetry-collector-contrib:0.166.0
     container_name: multiregion-otel-collector
     user: "0:0"
     command: ["--config=/etc/otelcol-contrib/config.yaml"]
