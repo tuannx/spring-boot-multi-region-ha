@@ -3,7 +3,7 @@
 #   docker compose -f docker-compose.floci.yml -f docker-compose.floci-active-regions.yml up -d
 services:
   floci-apse1:
-    image: floci/floci:2.2.0
+    image: floci/floci:2.6.0
     container_name: spring-ha-floci-apse1
     environment:
       FLOCI_DEFAULT_REGION: ap-southeast-1
@@ -24,7 +24,7 @@ services:
       - floci-net
 
   floci-apne1:
-    image: floci/floci:2.2.0
+    image: floci/floci:2.6.0
     container_name: spring-ha-floci-apne1
     environment:
       FLOCI_DEFAULT_REGION: ap-northeast-1
